@@ -1,6 +1,6 @@
 # UTF-8 translations
-wst.calendarDate=동방력 {year}년 {month}월 {day}일
-wst.calendarMonth=동방력 {year}년 {month}월
+wst.calendarDate=토우레키 {year}년 {month}월 {day}일
+wst.calendarMonth=토우레키 {year}년 {month}월
 wst.hours={count}시간
 (天)=(天)
 1. 発音=1. 발음
