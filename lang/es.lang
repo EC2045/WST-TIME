@@ -1,5 +1,8 @@
 # UTF-8 translations
-(天)=(Cielo)
+wst.calendarDate=Día {day} del mes {month}, año {year} del calendario oriental
+wst.calendarMonth=Mes {month} del año {year} del calendario oriental
+wst.hours={count} horas
+(天)=(天)
 1. 発音=1. Pronunciación
 1分\=145秒=1 minuto \= 145 segundos
 1日\=29時=1 día \= 29 horas
@@ -72,7 +75,7 @@
 名前=nombre
 名詞 (Noun)=Sustantivo
 和=suma
-和音陣国 — WST±0=Acorde Jinkoku — WST±0
+和温陣国 — WST±0=Waon Jinkoku — WST±0
 問い100%=Pregunta 100%
 団体について=Sobre la organización
 国家と言語=nación y lengua
@@ -104,8 +107,8 @@
 明朝体=fuente mincho
 未来技術=tecnología del futuro
 条件=condiciones
-東暦2045年 1月=Enero de 2045 del calendario oriental.
-東暦2045年 1月 1日=1 de enero de 2045 del calendario oriental.
+東暦2045年 1月=Mes 1 del año 2045 del calendario oriental
+東暦2045年 1月 1日=Día 1 del mes 1, año 2045 del calendario oriental
 東暦の標準時とカレンダーを確認できる時計・暦サイト。=Un sitio de reloj y calendario donde puedes consultar la hora estándar y el calendario del calendario oriental.
 東暦標準時=Hora estándar del calendario oriental
 東暦標準時時計 & カレンダー=Calendario oriental, reloj y calendario estándar.
@@ -167,5 +170,5 @@
 駿=Rehuir
 鼻母音=vocal nasal
 検索...=検索...
-読み込み中...=読み込み中...
+読み込み中...=Cargando...
 @intro=Un sitio de reloj y calendario donde puedes consultar la hora estándar y el calendario del calendario oriental.

@@ -1,4 +1,7 @@
 # UTF-8; escaped key=value
+wst.calendarDate=東暦{year}年 {month}月 {day}日
+wst.calendarMonth=東暦{year}年 {month}月
+wst.hours={count} 時間
 説明=説明
 概要=概要
 文法=文法
@@ -158,7 +161,7 @@
 律=律
 水=水
 標準時帯 (WST)=標準時帯 (WST)
-和音陣国 — WST±0=和音陣国 — WST±0
+和温陣国 — WST±0=和温陣国 — WST±0
 日本 (JST領域) — WST-2=日本 (JST領域) — WST-2
 表示モード=表示モード
 両方=両方

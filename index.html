@@ -284,7 +284,7 @@ body {
       </label>
 
       <select id="timezone" class="bg-slate-900/90 border border-slate-700 text-cyan-300 rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-cyan-400 transition-colors cursor-pointer">
-        <option value="0">和音陣国 — WST±0</option>
+        <option value="0">和温陣国 — WST±0</option>
         <option value="-2">日本 (JST領域) — WST-2</option>
         <option value="-4">WST-4</option>
         <option value="-3">WST-3</option>
@@ -507,7 +507,9 @@ function renderCalendar(currentEastDate) {
   const grid = document.getElementById("calendarGrid");
   grid.innerHTML = "";
 
-  document.getElementById("calendarTitle").textContent = `東暦${viewCalendarYear}年 ${viewCalendarMonth}月`;
+  document.getElementById("calendarTitle").textContent = window.EC_I18N?.format('wst.calendarMonth', {
+    year: viewCalendarYear, month: viewCalendarMonth
+  }) ?? `東暦${viewCalendarYear}年 ${viewCalendarMonth}月`;
 
   // 1日の曜日を取得
   const firstDayIndex = getEastDayOfWeekIndex(viewCalendarYear, viewCalendarMonth, 1);
@@ -561,8 +563,9 @@ function updateClock() {
     `${formattedHour}:${formattedMinute}:${formattedSecond}`;
 
   // 日付・曜日表記
-  document.getElementById("date").textContent = 
-    `東暦${east.year}年 ${east.month}月 ${east.day}日`;
+  document.getElementById("date").textContent = window.EC_I18N?.format('wst.calendarDate', {
+    year: east.year, month: east.month, day: east.day
+  }) ?? `東暦${east.year}年 ${east.month}月 ${east.day}日`;
   document.getElementById("dayOfWeek").textContent = `(${east.dayOfWeekName})`;
 
   // アナログ時計の針
@@ -578,17 +581,20 @@ function updateClock() {
   const longitude = timezone * LONGITUDE_PER_HOUR;
   const japanDifference = timezone + 2;
 
+  const translateLabel = label => window.EC_I18N?.translate(label) ?? label;
+  const difference = `${japanDifference >= 0 ? "+" : ""}${japanDifference}`;
+  const hours = window.EC_I18N?.format('wst.hours', { count: difference }) ?? `${difference} 時間`;
   document.getElementById("timezoneInfo").innerHTML = `
     <div class="p-2 rounded-xl bg-slate-900/60 border border-slate-800">
-      <div class="text-slate-500 text-xs">現在タイムゾーン</div>
+      <div class="text-slate-500 text-xs">${translateLabel('現在タイムゾーン')}</div>
       <div class="text-cyan-300 font-semibold tech-font mt-0.5">WST ${timezone >= 0 ? "+" : ""}${timezone}</div>
     </div>
     <div class="p-2 rounded-xl bg-slate-900/60 border border-slate-800">
-      <div class="text-slate-500 text-xs">日本(JST)との差</div>
-      <div class="text-slate-200 font-semibold tech-font mt-0.5">${japanDifference >= 0 ? "+" : ""}${japanDifference} 時間</div>
+      <div class="text-slate-500 text-xs">${translateLabel('日本(JST)との差')}</div>
+      <div class="text-slate-200 font-semibold tech-font mt-0.5">${hours}</div>
     </div>
     <div class="p-2 rounded-xl bg-slate-900/60 border border-slate-800">
-      <div class="text-slate-500 text-xs">基準子午線経度差</div>
+      <div class="text-slate-500 text-xs">${translateLabel('基準子午線経度差')}</div>
       <div class="text-slate-200 font-semibold tech-font mt-0.5">${longitude >= 0 ? "+" : ""}${longitude.toFixed(2)}°</div>
     </div>
   `;
