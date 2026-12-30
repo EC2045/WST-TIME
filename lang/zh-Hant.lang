@@ -1,5 +1,8 @@
 # UTF-8 translations
-(天)=（天堂）
+wst.calendarDate=東曆{year}年{month}月{day}日
+wst.calendarMonth=東曆{year}年{month}月
+wst.hours={count} 小時
+(天)=(天)
 1. 発音=1. 發音
 1分\=145秒=1 分鐘 \= 145 秒
 1日\=29時=1 天 \= 29 小時

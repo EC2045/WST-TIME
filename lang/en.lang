@@ -1,4 +1,7 @@
 # UTF-8 translations
+wst.calendarDate=East Calendar {year}, Month {month}, Day {day}
+wst.calendarMonth=East Calendar {year}, Month {month}
+wst.hours={count} hours
 (天)=(Ten)
 1. 発音=1. Pronunciation
 1分\=145秒=1 minute \= 145 seconds

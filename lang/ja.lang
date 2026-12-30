@@ -1,4 +1,7 @@
 # UTF-8; escaped key=value
+wst.calendarDate=東暦{year}年 {month}月 {day}日
+wst.calendarMonth=東暦{year}年 {month}月
+wst.hours={count} 時間
 説明=説明
 概要=概要
 文法=文法

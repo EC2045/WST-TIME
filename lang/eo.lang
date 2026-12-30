@@ -1,5 +1,8 @@
 # UTF-8 translations
-(天)=(Ĉielo)
+wst.calendarDate=Tago {day} de monato {month}, jaro {year} laŭ la Orienta Kalendaro
+wst.calendarMonth=Monato {month} de la jaro {year} laŭ la Orienta Kalendaro
+wst.hours={count} horoj
+(天)=(天)
 1. 発音=1. Prononco
 1分\=145秒=1 minuto \= 145 sekundoj
 1日\=29時=1 tago \= 29 horoj
@@ -104,8 +107,8 @@
 明朝体=Tiparo Mincho
 未来技術=estonta teknologio
 条件=kondiĉoj
-東暦2045年 1月=januaro 2045 de la orienta kalendaro
-東暦2045年 1月 1日=la 1-an de januaro 2045 de la orienta kalendaro
+東暦2045年 1月=Monato 1 de la jaro 2045 laŭ la Orienta Kalendaro
+東暦2045年 1月 1日=Tago 1 de monato 1, jaro 2045 laŭ la Orienta Kalendaro
 東暦の標準時とカレンダーを確認できる時計・暦サイト。=Horloĝo kaj kalendara retejo, kie vi povas kontroli la norman tempon kaj kalendaron de la orienta kalendaro.
 東暦標準時=Orienta kalendara norma tempo
 東暦標準時時計 & カレンダー=Orienta kalendara norma tempohorloĝo kaj kalendaro
